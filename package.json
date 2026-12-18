@@ -1,0 +1,29 @@
+{
+  "name": "lumen-clinic-assistant",
+  "version": "0.1.0",
+  "description": "Demo: a clinic assistant on the visitor's own AI with AI Connect",
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc && vite build",
+    "preview": "vite preview",
+    "test": "vitest run",
+    "typecheck": "tsc"
+  },
+  "license": "MIT",
+  "dependencies": {
+    "@tensorpass/aiconnect": "^0.1.24",
+    "@tensorpass/aiconnect-react": "^0.1.24",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1"
+  },
+  "devDependencies": {
+    "@types/react": "^19.3.4",
+    "@types/react-dom": "^19.3.0",
+    "@vitejs/plugin-react": "^6.3.1",
+    "typescript": "^7.1.2",
+    "vite": "^8.4.4",
+    "vitest": "^5.1.2"
+  },
+  "private": true,
+  "type": "module"
+}
